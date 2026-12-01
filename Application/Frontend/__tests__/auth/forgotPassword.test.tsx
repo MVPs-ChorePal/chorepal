@@ -47,7 +47,7 @@ describe('ForgotPassword', () => {
     });
     expect(supabase.rpc).not.toHaveBeenCalled();
     expect(supabase.auth.resetPasswordForEmail).not.toHaveBeenCalled();
-    expect(await findByText('If that username is in a household, we emailed a code to your grown-up. Enter it and choose a new password.')).toBeTruthy();
+    expect(await findByText('If that username is in a household, we emailed a code to your parent. Enter it and choose a new password.')).toBeTruthy();
   });
 
   it("child: the code is checked against the child's own login address", async () => {

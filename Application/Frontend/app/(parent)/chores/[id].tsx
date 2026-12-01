@@ -277,7 +277,8 @@ export default function ParentChoreReview() {
             <View>
               <View pointerEvents="none" style={styles.photoLedge} />
               <View style={styles.photo}>
-                {photoKey ? (
+                {/* wait for the signed link - an empty uri logs "Image url is nil" */}
+                {photoKey && photoUrls[photoKey] ? (
                   <Image
                     testID="chore-photo"
                     source={{ uri: photoUrls[photoKey] }}
@@ -331,12 +332,16 @@ export default function ParentChoreReview() {
               <View>
                 <View pointerEvents="none" style={styles.photoLedge} />
                 <View style={styles.photo}>
-                  <Image
-                    source={{ uri: photoUrls[chore.before_image_key] }}
-                    style={styles.photoImage}
-                    contentFit="cover"
-                    onError={(e) => console.error('chore photo failed to load:', chore.before_image_key, e.error)}
-                  />
+                  {photoUrls[chore.before_image_key] ? (
+                    <Image
+                      source={{ uri: photoUrls[chore.before_image_key] }}
+                      style={styles.photoImage}
+                      contentFit="cover"
+                      onError={(e) => console.error('chore photo failed to load:', chore.before_image_key, e.error)}
+                    />
+                  ) : (
+                    <IconPhoto size={40} color={colors.icon.secondary} />
+                  )}
                   <View style={styles.photoToggle}>
                     <Pill selected>Before</Pill>
                   </View>
