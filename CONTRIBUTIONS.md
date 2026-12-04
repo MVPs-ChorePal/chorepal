@@ -2,6 +2,12 @@
 
 **Rue Desta**
 
+My contributions to ChorePal focused on frontend development and UI design, with an emphasis on creating a clear and consistent experience for parents and children. Our team used React Native to develop the mobile application, and I contributed to the frontend screens, layout, navigation, and visual organization. I worked on how users move between screens and interact with features such as chore assignments, photo submissions, AI feedback, parent approval, and rewards. This included organizing information so users could understand their available actions and follow the chore completion process.
+
+I also used Figma extensively to plan and refine the interface. I created screen layouts, organized design elements, and connected screens into an interactive prototype that demonstrated the parent and child workflows. Figma helped me explore different screen arrangements, maintain consistent colors and typography, and identify areas where navigation could be improved. I used the prototype to communicate design ideas with teammates, gather feedback, and support our project demonstration.
+
+In addition to frontend and design work, I contributed to project documentation by helping write, review, and organize sections of our deliverables. I helped explain the application’s features and user workflows so the documentation clearly reflected our design and intended functionality. Throughout the project, I communicated progress consistently and collaborated with teammates to keep the interface and documentation aligned with ChorePal’s requirements.
+
 **Mario Nolasco-Cortez**
 
 **Abdulazeez Maiyegun**
