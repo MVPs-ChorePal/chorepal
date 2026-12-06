@@ -52,5 +52,4 @@ In addition to frontend and design work, I contributed to project documentation 
 - Made the app run on web: the Supabase client no longer crashes during server pre-rendering, and I adjusted the login page layout for the browser
 - Database and setup:
   - Added the missing `display_name` and `due_date` columns to the schema, with a migration.
-  - Set up the Supabase environment configuration for the frontend.
   - Cleaned up the create-chore form by removing the unused description field.
