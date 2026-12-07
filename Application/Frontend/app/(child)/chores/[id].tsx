@@ -386,7 +386,7 @@ export default function ChoreSubmissionMachine() {
           <View style={styles.celebrationChoreRow}>
             <View pointerEvents="none" style={styles.celebrationChoreLedge} />
             <View style={styles.celebrationChoreCard}>
-              <Image source={{ uri: photoUrls[chore.after_image_key] }} style={styles.celebrationThumb} />
+              {photoUrls[chore.after_image_key] ? <Image source={{ uri: photoUrls[chore.after_image_key] }} style={styles.celebrationThumb} /> : <View style={styles.celebrationThumb} />}
               
               {/* {chore?.before_image_key ? (
                 <Image source={{ uri: photoUrls[chore.before_image_key] }} style={styles.img} />
@@ -430,7 +430,7 @@ export default function ChoreSubmissionMachine() {
           </View>
 
           <View style={styles.photoBox}>
-            <Image source={{ uri: photoUrls[chore.after_image_key] }} style={styles.photoImage} />
+            {photoUrls[chore.after_image_key] ? <Image source={{ uri: photoUrls[chore.after_image_key] }} style={styles.photoImage} /> : null}
             <Pill bordered style={styles.photoLabel}>Your photo</Pill>
           </View>
         </ScrollView>
